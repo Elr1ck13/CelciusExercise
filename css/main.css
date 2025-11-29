@@ -1,0 +1,190 @@
+body {
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, blue, #ACB6E5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 62rem;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 1.3rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.3rem 1rem black;
+    text-align: center;
+    width: 31rem;
+}
+
+h1 {
+    margin-bottom: 0.35rem;
+    color: #312f2f;
+    font-size: 2rem;
+}
+
+p {
+    font-size: 1.2rem;
+    margin-bottom: 0.35rem;
+    color: #312f2f;
+}
+
+#inpTemp {
+    width: 80%;
+    padding: 0.5rem;
+    margin: 0.5rem 0;
+    border: 0.1rem solid gray;
+    border-radius: 0.35rem;
+    text-align: center;
+    font-size: 1rem;
+    transition: transform 0.3s;
+}
+
+#inpTemp:focus {
+    transform: scale(1.05);
+    border-color: #74ebd5;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-around;
+    margin: 0.5rem 0;
+}
+
+button {
+    height: 2.5rem;
+    padding: 0.35rem 0.5rem;
+    border: none;
+    border-radius: 0.35rem;
+    background-color: #74ebd5;
+    color: black;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 0.3s, background 0.3s;
+}
+
+button:hover {
+    background-color: #5ac8d4;
+    transform: scale(1.1) rotate(-2deg);
+}
+
+#divResults {
+    margin-top: 1rem;
+    font-size: 18px;
+    font-weight: bold;
+    color: #4e4c4c;
+    animation: slideUp 0.8s ease-in-out;
+}
+
+/* Animaciones */
+
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#iceCubes {
+    padding: 4rem 0;
+    background: #c9dbe9;
+    background: -webkit-linear-gradient(top, #c9dbe9 0%, white 100%);
+    background: -linear-gradient(top, #c9dbe9 0%, white 100%);
+    background: -moz-linear-gradient(top, #c9dbe9 0%, white 100%);
+}
+
+.iceCube {
+    width: 8rem;
+    height: 2.5rem;
+    background: white;
+
+    border-radius: 8rem;
+    -moz-border-radius: 8rem;
+    -webkit-border-radius: 8rem;
+
+    position: relative;
+}
+
+.iceCube:before,
+.iceCube:after {
+    content: '';
+    position: absolute;
+    background: white;
+    width: 4rem;
+    height: 4.2rem;
+    position: absolute;
+    top: -0.5rem;
+    left: 0.35rem;
+
+    border-radius: 4rem;
+    -moz-border-radius: 4rem;
+    -webkit-border-radius: 4rem;
+
+    -webkit-transform: rotate(30deg);
+    transform: rotate(30deg);
+    -moz-transform: rotate(30deg);
+}
+
+.iceCube:after {
+    width: 11rem;
+    height: 11rem;
+    top: -2.3rem;
+    left: auto;
+    right: 0.5rem;
+}
+
+.x1 {
+    -webkit-animation: moveiceCubes 15s linear infinite;
+    -moz-animation: moveiceCubes 15s linear infinite;
+    -o-animation: moveiceCubes 15s linear infinite;
+}
+
+.x2 {
+    left: 8rem;
+
+    -webkit-transform: scale(0.6);
+    -moz-transform: scale(0.6);
+    transform: scale(0.6);
+    opacity: 0.6;
+    -webkit-animation: moveiceCubes 25s linear infinite;
+    -moz-animation: moveiceCubes 25s linear infinite;
+    -o-animation: moveiceCubes 25s linear infinite;
+}
+
+
+@-webkit-keyframes moveiceCubes {
+    0% {
+        margin-left: 1000px;
+    }
+
+    100% {
+        margin-left: -1000px;
+    }
+}
+
+@-moz-keyframes moveiceCubes {
+    0% {
+        margin-left: 1000px;
+    }
+
+    100% {
+        margin-left: -1000px;
+    }
+}
+
+@-o-keyframes moveiceCubes {
+    0% {
+        margin-left: 1000px;
+    }
+
+    100% {
+        margin-left: -1000px;
+    }
+}
